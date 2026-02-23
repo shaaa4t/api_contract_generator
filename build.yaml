@@ -1,0 +1,8 @@
+builders:
+  contract:
+    import: "package:api_contract_generator/api_contract_generator.dart"
+    builder_factories: ["contractBuilder"]
+    build_extensions: {".dart": [".contract.g.part"]}
+    auto_apply: dependents
+    build_to: cache
+    applies_builders: ["source_gen|combining_builder"]
